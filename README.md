@@ -1,4 +1,4 @@
-﻿# agent-browser
+# agent-browser
 
 Headless browser automation CLI for AI agents. Fast Rust CLI with Node.js fallback.
 
@@ -663,4 +663,4 @@ Apache-2.0
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe
