@@ -28,7 +28,7 @@ npm-debug.log*
 Thumbs.db
 
 # Test artifacts
-*.png
+# *.png
 *.jpeg
 *.jpg
 

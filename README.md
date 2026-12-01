@@ -1,4 +1,4 @@
-**Idiomas:** [Português](README.pt.md)
+[![arckhe-agent-browser — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agent-browser/)
 
 # agent-browser
 
@@ -662,7 +662,3 @@ curl -o .claude/skills/arckhe-agent-browser/SKILL.md \
 ## License
 
 Apache-2.0
-
----
-
-Projeto adaptado da comunidade ARCKHÉ TDS - ARCKHÉe
