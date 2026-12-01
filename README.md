@@ -1,3 +1,5 @@
+**Idiomas:** [Português](README.pt.md)
+
 # agent-browser
 
 Headless browser automation CLI for AI agents. Fast Rust CLI with Node.js fallback.
@@ -646,15 +648,15 @@ Core workflow:
 For Claude Code, a [skill](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices) provides richer context:
 
 ```bash
-cp -r node_modules/agent-browser/skills/agent-browser .claude/skills/
+cp -r node_modules/arckhe-agent-browser/skills/agent-browser .claude/skills/
 ```
 
 Or download:
 
 ```bash
 mkdir -p .claude/skills/agent-browser
-curl -o .claude/skills/agent-browser/SKILL.md \
-  https://raw.githubusercontent.com/vercel-labs/agent-browser/main/skills/agent-browser/SKILL.md
+curl -o .claude/skills/arckhe-agent-browser/SKILL.md \
+  https://raw.githubusercontent.com/vercel-labs/arckhe-agent-browser/main/skills/arckhe-agent-browser/SKILL.md
 ```
 
 ## License

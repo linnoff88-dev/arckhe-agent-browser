@@ -61,11 +61,11 @@ Core workflow:
 
         <h3>Claude Code skill</h3>
         <p>For richer context:</p>
-        <CodeBlock code="cp -r node_modules/agent-browser/skills/agent-browser .claude/skills/" />
+        <CodeBlock code="cp -r node_modules/arckhe-agent-browser/skills/agent-browser .claude/skills/" />
         <p>Or download:</p>
         <CodeBlock code={`mkdir -p .claude/skills/agent-browser
-curl -o .claude/skills/agent-browser/SKILL.md \\
-  https://raw.githubusercontent.com/vercel-labs/agent-browser/main/skills/agent-browser/SKILL.md`} />
+curl -o .claude/skills/arckhe-agent-browser/SKILL.md \\
+  https://raw.githubusercontent.com/vercel-labs/arckhe-agent-browser/main/skills/arckhe-agent-browser/SKILL.md`} />
       </div>
     </div>
   );
